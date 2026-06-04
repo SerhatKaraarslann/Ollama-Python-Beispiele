@@ -1,0 +1,75 @@
+Here is the categorized list of grocery items:
+
+**Produce:**
+
+1. Apples
+2. Bananas
+3. Bell Peppers
+4. Broccoli
+5. Carrots
+6. Lettuce
+7. Mushrooms
+8. Onions
+9. Potatoes
+10. Spinach
+11. Strawberries
+12. Tomatoes
+
+**Dairy:**
+
+1. Butter
+2. Cheese
+3. Eggs
+4. Milk
+5. Yogurt
+
+**Meat/Fish/Poultry:**
+
+1. Chicken Breast
+2. Ground Beef
+3. Salmon
+4. Shrimp
+5. Sucuk (note: sucuk is a type of cured meat, but I've categorized it here as it's not typically considered a fish/poultry product)
+
+**Bakery:**
+
+1. Bread
+
+**Pantry:**
+
+1. Almonds
+2. Cereal
+3. Flour
+4. Granola Bars
+5. Oatmeal
+6. Peanut Butter
+7. Rice
+8. Sugar
+
+**Beverages:**
+
+1. Coffee
+2. Orange Juice
+3. Soda
+4. Tea
+
+**Pantry (Miscellaneous):**
+
+1. Honey
+2. Jam
+3. Olive Oil
+
+**Snacks:**
+
+1. Chocolate
+2. Chips
+3. Ice Cream
+
+**Household Supplies:**
+
+1. Dish Soap
+2. Laundry Detergent
+3. Paper Towels
+4. Shampoo
+5. Toothpaste
+6. Toilet Paper
